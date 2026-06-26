@@ -1,4 +1,3 @@
-import CountUp from "react-countup";
 import { Trophy, Users, BarChart3, Wallet } from "lucide-react";
 
 const stats = [
@@ -59,7 +58,7 @@ function Statistics() {
 
                 <h3 className="text-5xl font-bold">
                     {stat.prefix ?? ""}
-                    {stat.value}
+                    {stat.value.toLocaleString()}
                     {stat.suffix}
                 </h3>
 
