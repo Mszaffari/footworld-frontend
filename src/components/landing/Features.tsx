@@ -1,80 +1,100 @@
-import { Trophy, Users, Calendar, BarChart3, ShieldCheck, Zap } from "lucide-react";
+import {
+  Trophy,
+  Users,
+  CalendarDays,
+  BarChart3,
+  ShieldCheck,
+  Activity,
+} from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 const features = [
   {
     icon: Trophy,
-    title: "Tournament Builder",
+    title: "Smart Tournament Engine",
     description:
-      "Create knockout or league tournaments in minutes with automatic fixtures.",
+      "Create league, knockout or custom tournaments with automatic fixture generation.",
   },
   {
     icon: Users,
-    title: "Team Management",
+    title: "Team & Player Management",
     description:
-      "Manage teams, players, registrations and approvals from one dashboard.",
+      "Manage clubs, players, coaches and registrations from one centralized dashboard.",
   },
   {
-    icon: Calendar,
-    title: "Fixtures & Results",
+    icon: CalendarDays,
+    title: "Fixtures & Scheduling",
     description:
-      "Generate fixtures instantly and update live match results.",
+      "Generate fixtures, assign venues and keep every match perfectly organized.",
+  },
+  {
+    icon: Activity,
+    title: "Live Match Center",
+    description:
+      "Update scores in real time with instant standings and match statistics.",
   },
   {
     icon: BarChart3,
-    title: "Analytics",
+    title: "Performance Analytics",
     description:
-      "Track team performance, standings, goals and tournament insights.",
+      "Analyze team performance, goals, clean sheets and tournament insights.",
   },
   {
     icon: ShieldCheck,
-    title: "Verified Registration",
+    title: "Secure Organizer Portal",
     description:
-      "Secure registrations with organizer approval and player verification.",
-  },
-  {
-    icon: Zap,
-    title: "Live Experience",
-    description:
-      "Real-time scores, standings and tournament updates for everyone.",
+      "Approve registrations, verify teams and manage tournaments securely.",
   },
 ];
 
 function Features() {
   return (
-    <section className="bg-[#0B0F19] px-6 py-24 text-white">
-      <div className="mx-auto max-w-7xl">
+    <section
+      id="features"
+      className="bg-[#0B0F19] py-28 text-white"
+    >
+      <div className="mx-auto max-w-7xl px-6">
 
-        <h2 className="mb-4 text-center text-4xl font-bold">
-          Everything you need to run football tournaments.
-        </h2>
+        <div className="mb-20 text-center">
 
-        <p className="mx-auto mb-16 max-w-2xl text-center text-slate-400">
-          Built for tournament organizers, team owners and players.
-        </p>
+          <h2 className="text-4xl font-bold lg:text-5xl">
+            Everything You Need To Run Football.
+          </h2>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <p className="mx-auto mt-5 max-w-3xl text-lg text-slate-400">
+            FootWorld provides every tool required to organize, manage and
+            grow professional football tournaments from one platform.
+          </p>
+
+        </div>
+
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
           {features.map((feature) => {
             const Icon = feature.icon;
 
             return (
               <Card
                 key={feature.title}
-                className="rounded-2xl border-slate-700 bg-slate-900 p-8 transition hover:border-green-500"
+                className="group rounded-3xl border border-slate-700 bg-slate-900 p-8 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-green-500 hover:shadow-green-500/10"
               >
-                <Icon className="mb-6 h-10 w-10 text-green-500" />
+                <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-green-500/10 transition group-hover:bg-green-500/20">
+                  <Icon className="h-8 w-8 text-green-500" />
+                </div>
 
-                <h3 className="mb-3 text-xl font-semibold">
+                <h3 className="mb-4 text-2xl font-bold">
                   {feature.title}
                 </h3>
 
-                <p className="text-slate-400">
+                <p className="leading-7 text-slate-400">
                   {feature.description}
                 </p>
               </Card>
             );
           })}
+
         </div>
+
       </div>
     </section>
   );

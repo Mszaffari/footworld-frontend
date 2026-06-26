@@ -1,5 +1,7 @@
-import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
 function Hero() {
@@ -8,10 +10,11 @@ function Hero() {
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-16 px-6 py-16 lg:flex-row lg:py-20">
 
         {/* Left Section */}
+
         <div className="flex-1">
 
-          <Badge className="mb-6 bg-green-600 px-4 py-1 hover:bg-green-700">
-            ⚽ FOOTWORLD
+          <Badge className="mb-6 bg-green-600 px-4 py-1 text-sm font-semibold hover:bg-green-700">
+            FOOTWORLD
           </Badge>
 
           <h1 className="mb-6 text-5xl font-extrabold leading-tight lg:text-7xl">
@@ -27,13 +30,22 @@ function Hero() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <Button size="lg">
-              Create Tournament
-            </Button>
 
-            <Button variant="secondary" size="lg">
-              Explore Tournaments
-            </Button>
+            <Link to="/register">
+              <Button size="lg">
+                Get Started
+              </Button>
+            </Link>
+
+            <Link to="/login">
+              <Button
+                size="lg"
+                variant="outline"
+              >
+                Sign In
+              </Button>
+            </Link>
+
           </div>
 
         </div>
@@ -48,7 +60,7 @@ function Hero() {
               Registration Open
             </Badge>
 
-            <h2 className="mb-2 text-3xl font-bold text-white">
+            <h2 className="mb-2 text-3xl font-bold">
               Davanagere Champions League
             </h2>
 
@@ -59,23 +71,43 @@ function Hero() {
             <div className="space-y-5">
 
               <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-                <span className="text-slate-300">👥 Teams</span>
-                <span className="font-semibold text-white">16</span>
+                <span className="text-slate-300">
+                  Teams
+                </span>
+
+                <span className="font-semibold">
+                  16
+                </span>
               </div>
 
               <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-                <span className="text-slate-300">✅ Registered</span>
-                <span className="font-semibold text-white">12</span>
+                <span className="text-slate-300">
+                  Registered
+                </span>
+
+                <span className="font-semibold">
+                  12
+                </span>
               </div>
 
               <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-                <span className="text-slate-300">🏆 Prize Pool</span>
-                <span className="font-semibold text-green-500">₹25,000</span>
+                <span className="text-slate-300">
+                  Prize Pool
+                </span>
+
+                <span className="font-semibold text-green-500">
+                  ₹25,000
+                </span>
               </div>
 
               <div className="flex items-center justify-between">
-                <span className="text-slate-300">📍 Venue</span>
-                <span className="font-semibold text-white">Davanagere</span>
+                <span className="text-slate-300">
+                  Venue
+                </span>
+
+                <span className="font-semibold">
+                  Davanagere
+                </span>
               </div>
 
             </div>

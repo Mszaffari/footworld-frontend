@@ -1,23 +1,23 @@
-import { Trophy, Users, ChartColumn } from "lucide-react";
+import { Trophy, Users, BarChart3 } from "lucide-react";
 
 const steps = [
   {
     icon: Trophy,
     title: "Create Tournament",
     description:
-      "Set up knockout or league tournaments with fixtures and venues.",
+      "Create knockout or league tournaments in minutes with fixtures and venues.",
   },
   {
     icon: Users,
     title: "Register Teams",
     description:
-      "Team owners register players and organizers approve entries.",
+      "Teams join, organizers approve registrations and build the competition.",
   },
   {
-    icon: ChartColumn,
-    title: "Track Live",
+    icon: BarChart3,
+    title: "Track Everything",
     description:
-      "Update scores, standings and analytics automatically after every match.",
+      "Live scores, standings, statistics and analytics update automatically.",
   },
 ];
 
@@ -32,11 +32,11 @@ function HowItWorks() {
         <div className="mb-16 text-center">
 
           <h2 className="text-4xl font-bold">
-            How FootWorld Works
+            How It Works
           </h2>
 
           <p className="mt-4 text-slate-400">
-            Manage an entire tournament in three simple steps.
+            Everything needed to manage a football tournament.
           </p>
 
         </div>
@@ -51,11 +51,12 @@ function HowItWorks() {
                 key={step.title}
                 className="rounded-2xl border border-slate-700 bg-slate-900 p-8 transition-all duration-300 hover:-translate-y-2 hover:border-green-500"
               >
-                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-full bg-green-600/20">
+
+                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-full bg-green-600/10">
                   <Icon className="h-7 w-7 text-green-500" />
                 </div>
 
-                <p className="mb-2 text-green-500 font-semibold">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-green-500">
                   Step {index + 1}
                 </p>
 
